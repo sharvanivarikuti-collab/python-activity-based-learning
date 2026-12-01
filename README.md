@@ -3,13 +3,13 @@ ROOL NUMBER:26001044
 BRANCH:CSM
 SECTION:3
 TITLES OF 10 TOPICS
-1.Examination Result and Grace-Mark Validation
-2.Attendance Recovery Computation
-3.ATM Transaction Sequence Simulation
-4.Fuel Consumption and Route Comparison
-5.Progressive Water Tariff Analysis 
-6.Advanced Numeric Pattern Generator
-7.Password Policy Validation Engine
-8.String-Based Examination Answer Evaluation
-9.Student Feedback Sentiment Scoring
-10.Text Compression Using Character Runs
+1:Progressive Electricity Billing
+TOPIC2:Hospital Billing and Patient Classification
+TOPIC 3:Employee Payroll and Deduction Analysis
+TOPIC 4:Retail Billing with Multiple Discount Rules
+TOPIC 5:Manufacturing Cost and Profitability Analysis
+TOPIC 6:Multi-Currency Travel Budget Analysis
+TOPIC 7:Campus Event Financial Planning
+TOPIC 8:Examination Result and Grace-Mark Validation 
+TOPIC 9:Attendance Recovery Computation
+TOPIC 10:Advanced Numeric Pattern Generator
